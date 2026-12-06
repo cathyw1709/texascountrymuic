@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Texas Country Wrapped 2026</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="bg"></canvas>
+  <div id="scenes"></div>
+  <canvas id="gl"></canvas>
+  <div id="grain"></div>
+  <div id="vignette"></div>
+  <div id="prog"></div>
+  <div id="tap" data-nowc><span>Tap tempo</span><b>·</b><em>BPM measured live</em></div>
+  <div id="nudge" data-nowc>Playing — Shift+→ to skip</div>
+  <div id="boothint" data-nowc></div>
+  <div id="wc" data-nowc></div>
+  <aside id="setup" class="panel" data-nowc></aside>
+  <aside id="assets" class="panel" data-nowc></aside>
+  <aside id="credits" class="panel" data-nowc></aside>
+  <aside id="help" class="panel" data-nowc></aside>
+</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="crinkle" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".012 .02" numOctaves="4" seed="7" result="n"/>
+    <feDiffuseLighting in="n" surfaceScale="9" lighting-color="#fff" result="l"><feDistantLight azimuth="225" elevation="38"/></feDiffuseLighting>
+    <feColorMatrix type="saturate" values="0"/>
+  </filter>
+</svg>
+<script src="js/config.js"></script>
+<script src="js/credits.js"></script>
+<script src="js/geo.js"></script>
+<script src="js/core.js"></script>
+<script src="js/scenes1.js"></script>
+<script src="js/scenes2.js"></script>
+<script>boot();</script>
+</body>
+</html>
